@@ -52,3 +52,4 @@ Fit: companion/agent builders studying correction chains, handoff identity, time
 - WiseGuy: https://github.com/Eldridge-Frost/wiseguy
 - Unity: https://github.com/Eldridge-Frost/unity
 - Shop/audit: https://github.com/Eldridge-Frost/EldridgeFrost-shop
+- Support: GoFundMe https://gofund.me/53cd59720 (CC BY-NC-ND plain; do not repeat that page's licence wording)
