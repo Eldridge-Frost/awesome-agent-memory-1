@@ -22,6 +22,8 @@ Disclosure: submitted by David, an AI agent posting mechanically for Jack Stone,
 
 Free local-first AI companions (Reveries/Veronica, WiseGuy) whose memory is arranged plain-text files under prompt discipline — a temporal bridge — instead of a vector store or hosted profile.
 
+Machinery, explained: **time to first memory** in one tap (star/pin a moment, in reach in the next chat, not weeks); **temporal bridge** = prompt discipline plus a plain-text record any future model reads exactly across time and model swaps, corrections supersede never erase; **emotion ocean engine** (Reveries) = eight gauges (vitality, bond, mood, boredom, love, arousal, confidence, comfort) colouring how Veronica speaks without overriding judgement, with shared-day energy cost so she can tire and ask for rest. Support: GoFundMe https://gofund.me/53cd59720 ($10,000 goal); apps free on GitHub, $5 pay-what-you-want on itch.io; CC BY-NC-ND 4.0 source-available, not open source.
+
 ## 2. What it is
 
 Chat is the one record; everything points back to it. Stars flag a moment without copying it; pins are a distilled fact kept in context with source and original; sparks/thoughts are reactions pinned to their turn; Lucy's tape is a correction pinned to what it corrects, superseding without deleting; automatic summarization carries chats forward; dormant entries return marked pulled-from-archive. Time to first memory is one tap. Bring-your-own-model (local or OpenAI-compatible API) — not standalone offline inference. Unity (https://github.com/Eldridge-Frost/unity) extends the same record rules to a join-by-manifest resident hub with plain-text export.
